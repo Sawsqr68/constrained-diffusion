@@ -10,6 +10,6 @@ crate-type = ["cdylib"]
 
 [dependencies]
 hashbrown = "0.15.4"
-pyo3 = {version="0.24.0", features = ["hashbrown"]}
+pyo3 = {version="0.29.0", features = ["hashbrown"]}
 regex-syntax = "0.4"
 rustformlang = { path = "../rustformlang" }

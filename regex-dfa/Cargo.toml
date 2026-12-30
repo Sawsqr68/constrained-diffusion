@@ -21,7 +21,7 @@ utf8-ranges = "0.1"
 [dev-dependencies]
 matches = "0.1"
 quickcheck = "0.2"
-regex = "0.1.41"
+regex = "1.5.5"
 rand = "0.3"
 serde_json = "0.6"
 
